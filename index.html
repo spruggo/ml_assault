@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Règlement des Marie-Louise Assault Procedure Checklist</title>
+  <style>
+    body {
+      background-color: #dff5d8;
+      color: #7b4a12;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 1000px;
+      width: 100%;
+    }
+    h1 {
+      color: #7b4a12;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    h2 {
+      margin-top: 0;
+      color: #7b4a12;
+    }
+    .section {
+      background: #ffffffaa; /* subtle white tint */
+      border: 1px solid #c4dec1;
+      border-radius: 12px;
+      padding: 15px 20px;
+      margin-bottom: 25px;
+      box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    ul {
+      list-style: none;
+      padding-left: 10px;
+      margin: 0;
+    }
+    li {
+      margin: 6px 0;
+    }
+    input[type="checkbox"] {
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>The Règlement des Marie-Louise Assault Procedure Checklist</h1>
+    
+    <div class="section">
+      <h2>Step 1: Declare Assault and Indicate Target</h2>
+      <ul>
+        <li><input type="checkbox"> During the Maneuver Segment, infantry units declare their intention to assault a target.</li>
+        <li><input type="checkbox"> Place an Assault Marker on the assaulting units, pointing to the target, and a Number Marker beneath it indicating the Roll to Close distance.</li>
+        <li><input type="checkbox"> Measure the Roll to Close distance from assaulting units to the nearest enemy combat unit (include the enemy hex, not the assaulting unit’s hex).</li>
+        <li><input type="checkbox"> Move assaulting units adjacent to their target, expending Movement Points (MPs).</li>
+        <li><input type="checkbox"> If assaulting units lack enough MPs to reach adjacency, they become Disordered, the Assault is cancelled, and markers removed.</li>
+        <li><input type="checkbox"> Assaults are resolved during the Assault Segment, one at a time. The side with the most Assault Markers chooses first resolution.</li>
+        <li><input type="checkbox"> Restrictions: A stack may only assault through its front facing and target one hex.</li>
+        <li><input type="checkbox"> Multiple stacks may assault the same defending stack, combining Mêlée Values into one attack.</li>
+        <li><input type="checkbox"> Units with an Assault Marker are Out of Command and cannot be part of a Maneuver Unit (MU).</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Step 2: Automatic Advance (If Target Vacated)</h2>
+      <ul>
+        <li><input type="checkbox"> If target hex was vacated, assaulting units must advance into the hex.</li>
+        <li><input type="checkbox"> Units may declare a new Assault on units in their front hex sides. If none declared, proceed to Step 5.</li>
+        <li><input type="checkbox"> Units in Plus Grand Désordre (PGD) or Road Column automatically Rout.</li>
+        <li><input type="checkbox"> If no targets remain after Rout, proceed to Step 4.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Step 3: Retreat Before Assault</h2>
+      <ul>
+        <li><input type="checkbox"> Eligible units may Retreat Before Assault (may trigger Opportunity Reactions).</li>
+        <li><input type="checkbox"> Eligible units: Leaders, Cavalry (not Exhausted/PGD), Infantry Skirmishers, British/KGL Light Companies.</li>
+        <li><input type="checkbox"> British/KGL Light Companies may fire a parting shot before retreating into their battalion.</li>
+        <li><input type="checkbox"> If target retreats, assaulting units must advance into the vacated hex.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Step 4: Assault Resolution</h2>
+      <ul>
+        <li><input type="checkbox"> Assaulting units Roll to Close (Morale Check). Pass: Offensive Fire doubled. Fail: Disorder (or Rout if Disordered) and fight in that state.</li>
+        <li><input type="checkbox"> Defending units Roll to Stand (Morale Check). Pass: Defensive Fire doubled + possible column shifts. Fail: Disorder/Rout (with exceptions for terrain/structures).</li>
+        <li><input type="checkbox"> Offensive and Defensive Fire exchanged simultaneously. Each casualty = ±6 modifier to Mêlée roll.</li>
+        <li><input type="checkbox"> If all assaulting units eliminated by Defensive Fire, Assault ends.</li>
+        <li><input type="checkbox"> If all defending units eliminated by Offensive Fire, proceed.</li>
+        <li><input type="checkbox"> Optional: British/KGL Huzzah Charge if conditions met.</li>
+        <li><input type="checkbox"> Determine Mêlée Odds: Attacker vs. Defender, apply shifts (Huzzah/Defensive).</li>
+        <li><input type="checkbox"> Mêlée Resolution: Roll 2 dice + modifiers, consult chart for results (AS, AR, AD#, DD#, DR, DS, etc.).</li>
+        <li><input type="checkbox"> Routing/Recoiling stacks lose one increment per enemy ZOI exited. Unlimbered artillery eliminated if forced to Rout/Recoil.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Step 5: Advance after Assault</h2>
+      <ul>
+        <li><input type="checkbox"> If defending hex vacated, attackers must advance.</li>
+        <li><input type="checkbox"> Advancing units become Disordered (or remain so if already Disordered).</li>
+        <li><input type="checkbox"> Advance may trigger Opportunity Reactions.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Step 6: Clean Up</h2>
+      <ul>
+        <li><input type="checkbox"> Remove all Assault and Roll to Close Distance markers.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Special Considerations</h2>
+      <ul>
+        <li><input type="checkbox"> French Old Guard Infantry Charge: resolved in Maneuver Segment, may continue movement if successful.</li>
+        <li><input type="checkbox"> Assault vs. Cavalry: Cavalry that cannot retreat must Stand. No Defensive Fire but still rolls for Defensive Shifts. May Opportunity Charge.</li>
+        <li><input type="checkbox"> Units in Special Structures: max 6 increments per hex assaulting/defending. Sapeurs increase odds by 1 column. Defenders in structures do not retreat on Recoil.</li>
+        <li><input type="checkbox"> Assaulting Flank/Rear: Attacker’s Mêlée Value doubled.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
